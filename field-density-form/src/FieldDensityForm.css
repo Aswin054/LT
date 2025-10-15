@@ -1,0 +1,725 @@
+/* Main Container */
+.field-density-container {
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 30px;
+  background: #ffffff;
+  border: 2px solid #000;
+  font-family: 'Arial', sans-serif;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Print Header - Only visible in print */
+.print-header {
+  display: none;
+}
+
+/* Header Section */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #000;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.project-info h1 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+  text-align: center;
+}
+
+.project-info h2 {
+  font-size: 14px;
+  font-weight: normal;
+  margin: 0;
+  text-align: center;
+}
+
+.format-number {
+  text-align: right;
+  font-size: 11px;
+}
+
+/* Print Button */
+.print-btn {
+  padding: 0.5rem 1.5rem;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.print-btn:hover {
+  background: #5a6268;
+  transform: translateY(-1px);
+}
+
+/* Project Details */
+.project-details {
+  margin-bottom: 15px;
+  border: 1px solid #000;
+  padding: 10px 15px;
+  background: #fff;
+}
+
+.detail-row {
+  display: flex;
+  margin-bottom: 5px;
+  font-size: 11px;
+}
+
+.detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.detail-row .label {
+  font-weight: bold;
+  min-width: 100px;
+}
+
+.detail-row .value {
+  flex: 1;
+}
+
+.detail-row .revision {
+  margin-left: auto;
+  font-weight: bold;
+}
+
+/* Form Title */
+.form-title {
+  text-align: center;
+  margin: 15px 0;
+  padding: 10px;
+  background: #e8f4f8;
+  border: 1px solid #000;
+}
+
+.form-title h2 {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0 0 3px 0;
+}
+
+.form-title p {
+  font-size: 11px;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Form Table Wrapper */
+.form-table-wrapper {
+  margin-bottom: 20px;
+  border: 1px solid #000;
+  background: #fafafa;
+}
+
+.form-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.form-table tr {
+  border-bottom: 1px solid #ddd;
+}
+
+.form-table tr:last-child {
+  border-bottom: none;
+}
+
+.form-table td {
+  padding: 8px 10px;
+  border-right: 1px solid #ddd;
+  vertical-align: middle;
+}
+
+.form-table td:last-child {
+  border-right: none;
+}
+
+.form-table .label-cell {
+  font-size: 11px;
+  font-weight: bold;
+  color: #333;
+  background: #f0f0f0;
+  width: 22%;
+}
+
+.form-table .input-cell {
+  background: #fff;
+  width: 28%;
+}
+
+.form-table .input-cell.calculated {
+  background: #e9ecef;
+}
+
+.form-table input,
+.form-table select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #999;
+  border-radius: 3px;
+  font-size: 11px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.form-table input:focus,
+.form-table select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.25);
+}
+
+.form-table .input-cell.calculated input {
+  background: #e9ecef;
+  font-weight: bold;
+  color: #0056b3;
+}
+
+/* Test Pit Section */
+.test-pit-section {
+  margin: 20px 0;
+}
+
+.test-pit-section h3 {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  padding: 8px;
+  background: #d1ecf1;
+  border-left: 4px solid #0c5460;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #000;
+}
+
+.test-pit-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10px;
+}
+
+.test-pit-table thead {
+  background: #343a40;
+  color: white;
+}
+
+.test-pit-table th {
+  padding: 8px 6px;
+  text-align: center;
+  font-weight: bold;
+  border: 1px solid #000;
+  font-size: 9px;
+}
+
+.test-pit-table td {
+  padding: 8px 6px;
+  text-align: center;
+  border: 1px solid #999;
+  font-size: 10px;
+}
+
+.test-pit-table tbody tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.test-pit-table tbody tr:hover {
+  background: #e9ecef;
+}
+
+/* Editable cells - no inner boxes */
+.test-pit-table .editable-cell {
+  background: #e8f5e9;
+  cursor: text;
+  min-height: 20px;
+}
+
+.test-pit-table .editable-cell:hover {
+  background: #c8e6c9;
+}
+
+.test-pit-table .editable-cell:focus {
+  outline: 2px solid #007bff;
+  background: #fff;
+}
+
+.test-pit-table .calculated-cell {
+  background: #fff3cd;
+  font-weight: bold;
+  color: #856404;
+}
+
+/* Results Section */
+.results-section {
+  margin: 20px 0;
+  padding: 15px;
+  border: 1px solid #000;
+  background: #f0f8ff;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #ccc;
+  font-size: 11px;
+}
+
+.result-row:last-child {
+  border-bottom: none;
+}
+
+.result-row .label {
+  font-weight: bold;
+  color: #333;
+}
+
+.result-row .value {
+  font-weight: bold;
+  min-width: 120px;
+  text-align: right;
+}
+
+.result-row .value.calculated {
+  color: #0056b3;
+}
+
+.result-row.highlight {
+  background: #fff3cd;
+  padding: 10px 8px;
+  margin-top: 8px;
+  border: 2px solid #ffc107;
+}
+
+.result-row .value.pass {
+  color: #28a745;
+  font-size: 14px;
+}
+
+.result-row .value.fail {
+  color: #dc3545;
+  font-size: 14px;
+}
+
+/* Acceptance Criteria */
+.acceptance-criteria {
+  margin: 15px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+}
+
+.acceptance-criteria h3 {
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.acceptance-criteria ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.acceptance-criteria li {
+  padding: 3px 0;
+  font-size: 10px;
+}
+
+/* Signature Section */
+.signature-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+  padding: 15px;
+  border: 1px solid #000;
+}
+
+.signature-box {
+  border: 1px solid #999;
+  padding: 10px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.signature-box h4 {
+  font-size: 11px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  text-align: center;
+  border-bottom: 1px solid #000;
+  padding-bottom: 5px;
+  color: #2c3e50;
+}
+
+.signature-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.signature-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.signature-field label {
+  font-weight: 600;
+  font-size: 9px;
+  color: #555;
+}
+
+.signature-field input {
+  padding: 5px;
+  border: 1px solid #dfe4ea;
+  border-radius: 3px;
+  font-size: 10px;
+  font-family: inherit;
+}
+
+.signature-field input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.signature-line {
+  width: 100%;
+  height: 40px;
+  border-bottom: 1px solid #333;
+  margin-top: 3px;
+}
+
+/* Submit Section */
+.submit-section {
+  text-align: center;
+  margin-top: 20px;
+  padding: 15px 0;
+}
+
+.submit-btn {
+  padding: 0.8rem 2rem;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+/* Page Navigation within form */
+.form-page-navigation {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px 0;
+  border-top: 2px dashed #ccc;
+}
+
+.page-nav-btn {
+  padding: 12px 30px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.page-nav-btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+}
+
+.page-nav-btn.prev {
+  background: #6c757d;
+}
+
+.page-nav-btn.prev:hover {
+  background: #5a6268;
+}
+
+/* Print Styles - A4 Portrait Optimized */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 8mm 10mm;
+  }
+
+  body {
+    background: white;
+    padding: 0;
+    margin: 0;
+  }
+
+  .field-density-container {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+  }
+
+  .print-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #000;
+    padding-bottom: 3mm;
+    margin-bottom: 3mm;
+  }
+
+  .print-logo {
+    font-size: 10pt;
+    font-weight: bold;
+  }
+
+  .print-title h1 {
+    font-size: 9pt;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .screen-only,
+  .form-page-navigation {
+    display: none !important;
+  }
+
+  .project-details {
+    margin-bottom: 2mm;
+    padding: 2mm 3mm;
+    border: 0.5pt solid #000;
+  }
+
+  .detail-row {
+    font-size: 7pt;
+    margin-bottom: 1mm;
+  }
+
+  .detail-row .label {
+    min-width: 25mm;
+  }
+
+  .form-title {
+    margin: 2mm 0;
+    padding: 2mm;
+    border: 0.5pt solid #000;
+  }
+
+  .form-title h2 {
+    font-size: 10pt;
+    margin-bottom: 1mm;
+  }
+
+  .form-title p {
+    font-size: 7pt;
+  }
+
+  .form-table-wrapper {
+    margin-bottom: 3mm;
+    border: 0.5pt solid #000;
+  }
+
+  .form-table td {
+    padding: 1.5mm 2mm;
+    border: 0.5pt solid #000;
+  }
+
+  .form-table .label-cell {
+    font-size: 7pt;
+    background: #f0f0f0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .form-table input,
+  .form-table select {
+    padding: 1mm 1.5mm;
+    font-size: 7pt;
+    border: none;
+  }
+
+  .test-pit-section {
+    margin: 3mm 0;
+    page-break-inside: avoid;
+  }
+
+  .test-pit-section h3 {
+    font-size: 8pt;
+    padding: 1.5mm;
+    margin-bottom: 2mm;
+    background: #e0e0e0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .table-wrapper {
+    border: 0.5pt solid #000;
+  }
+
+  .test-pit-table {
+    font-size: 6.5pt;
+  }
+
+  .test-pit-table th {
+    padding: 1.5mm 1mm;
+    font-size: 6.5pt;
+    border: 0.5pt solid #000;
+    background: #e0e0e0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .test-pit-table td {
+    padding: 1.5mm 1mm;
+    font-size: 6.5pt;
+    border: 0.5pt solid #000;
+  }
+
+  .test-pit-table .editable-cell {
+    background: white !important;
+  }
+
+  .test-pit-table .calculated-cell {
+    background: #f5f5f5 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .results-section {
+    margin: 3mm 0;
+    padding: 2mm;
+    border: 0.5pt solid #000;
+  }
+
+  .result-row {
+    font-size: 7pt;
+    padding: 1mm 0;
+  }
+
+  .result-row.highlight {
+    padding: 2mm;
+    margin-top: 2mm;
+    background: #f0f0f0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .acceptance-criteria {
+    margin: 2mm 0;
+    padding: 2mm;
+    border: 0.5pt solid #000;
+  }
+
+  .acceptance-criteria h3 {
+    font-size: 7pt;
+    margin-bottom: 1.5mm;
+  }
+
+  .acceptance-criteria li {
+    font-size: 6.5pt;
+  }
+
+  .signature-section {
+    gap: 3mm;
+    margin: 3mm 0 0 0;
+    padding: 2mm;
+    border: 0.5pt solid #000;
+    page-break-inside: avoid;
+  }
+
+  .signature-box {
+    border: 0.5pt solid #000;
+    padding: 2mm;
+  }
+
+  .signature-box h4 {
+    font-size: 7pt;
+    margin-bottom: 2mm;
+    padding-bottom: 1mm;
+  }
+
+  .signature-content {
+    gap: 2mm;
+  }
+
+  .signature-field label {
+    font-size: 6pt;
+  }
+
+  .signature-field input {
+    padding: 0.5mm 1mm;
+    font-size: 6pt;
+    border: none;
+    border-bottom: 0.5pt solid #000;
+  }
+
+  .signature-line {
+    height: 8mm;
+    border-bottom: 0.5pt solid #000;
+  }
+}
+
+/* Responsive Design for Screen */
+@media screen and (max-width: 1200px) {
+  .signature-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .signature-box:last-child {
+    grid-column: 1 / -1;
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .header-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .signature-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .signature-box:last-child {
+    grid-column: 1;
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .field-density-container {
+    padding: 15px;
+  }
+  
+  .table-wrapper {
+    overflow-x: scroll;
+  }
+}
